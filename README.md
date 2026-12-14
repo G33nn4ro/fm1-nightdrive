@@ -14,7 +14,7 @@
 
 ![Emuwave panel running Night Drive with Sub Bass selected and the groove playing](docs/media/hero.png)
 
-Hold a bass note and watch the tunnel close over the car. Switch to a pad and the coast opens up. Play a lead line to raise the skyline, then hit the drums to send gantries across the road. Look closely at the license plate and you'll see **NC 86**.
+Hold a bass note and watch the tunnel close over the car. Switch to a pad and the coast opens up. Play a lead line to raise the skyline, then hit the drums to send gantries across the road.
 
 Made by [G33nn4ro](https://github.com/G33nn4ro) for the Advent calendar of [Santein’s Emuwave](https://github.com/Santein/emuwave). Night Drive brings **16 instruments**, **4 Ensemble layouts**, **20 synthesis engines** and a **two-bar recorder** to one cartridge.
 
